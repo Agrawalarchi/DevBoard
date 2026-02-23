@@ -1,13 +1,8 @@
-import './App.css'
-import ToDo from './ToDo.jsx'
-function App() {
- 
+import './index.css'
+import Dashboard from './Dashboard.jsx'
 
-  return (
-    <>
-      <ToDo/>
-    </>
-  )
+function App() {
+  return <Dashboard />
 }
 
 export default App
